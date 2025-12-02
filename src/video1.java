@@ -22,7 +22,7 @@ public class video1 {
         boolean bool = false;
 
         int[] colecaDeInteiros = {1, 2, 3, 4, 5};
-        int[] meusNumeros = new int[5]
+        int[] meusNumeros = new int[5];
 
         if (str.isBlank()) {
             System.out.println("string vazia");
